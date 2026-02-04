@@ -1,0 +1,15 @@
+{
+  "name": "sentiment-analyzer",
+  "version": "1.0.0",
+  "description": "Analyze customer reviews to find what customers love, hate, and want improved",
+  "main": "src/sentiment.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/sentiment.js",
+    "analyze": "node src/sentiment.js --analyze",
+    "trends": "node src/sentiment.js --trends"
+  },
+  "keywords": ["sentiment", "reviews", "analysis", "customer-feedback", "insights"],
+  "author": "Earth & RITA 🦋",
+  "license": "MIT"
+}

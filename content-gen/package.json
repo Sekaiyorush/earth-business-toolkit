@@ -1,0 +1,16 @@
+{
+  "name": "content-idea-generator",
+  "version": "1.0.0",
+  "description": "Auto-generate social media content ideas, blog topics, and marketing angles",
+  "main": "src/content-gen.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/content-gen.js",
+    "social": "node src/content-gen.js --social",
+    "blog": "node src/content-gen.js --blog",
+    "email": "node src/content-gen.js --email"
+  },
+  "keywords": ["content", "marketing", "social-media", "blog", "generator"],
+  "author": "Earth & RITA 🦋",
+  "license": "MIT"
+}

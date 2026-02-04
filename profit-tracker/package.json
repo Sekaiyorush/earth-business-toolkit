@@ -1,0 +1,16 @@
+{
+  "name": "profit-calculator",
+  "version": "1.0.0",
+  "description": "Calculate real profit after fees, track ROI, forecast revenue for digital products",
+  "main": "src/profit-calc.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/profit-calc.js",
+    "calc": "node src/profit-calc.js --calculate",
+    "forecast": "node src/profit-calc.js --forecast",
+    "track": "node src/profit-calc.js --track"
+  },
+  "keywords": ["profit", "calculator", "etsy", "fees", "roi", "revenue"],
+  "author": "Earth & RITA 🦋",
+  "license": "MIT"
+}

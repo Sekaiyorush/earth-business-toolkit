@@ -1,0 +1,25 @@
+{
+  "name": "earth-business-toolkit",
+  "version": "1.0.0",
+  "description": "Complete suite of automation tools for digital entrepreneurs",
+  "type": "module",
+  "scripts": {
+    "all": "node run-all.js",
+    "seo": "cd seo-hunter && npm start",
+    "content": "cd content-gen && npm start",
+    "profit": "cd profit-tracker && npm start",
+    "sentiment": "cd sentiment-analyzer && npm start",
+    "install:all": "npm install && cd seo-hunter && npm install && cd ../content-gen && npm install && cd ../profit-tracker && npm install && cd ../sentiment-analyzer && npm install"
+  },
+  "keywords": [
+    "business-tools",
+    "automation",
+    "etsy",
+    "digital-products",
+    "seo",
+    "content",
+    "analytics"
+  ],
+  "author": "Earth & RITA 🦋",
+  "license": "MIT"
+}

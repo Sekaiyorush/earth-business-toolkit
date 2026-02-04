@@ -1,0 +1,581 @@
+[
+  {
+    "date": "2026-02-04",
+    "day": "Wednesday",
+    "theme": "Motivation Monday",
+    "instagram": {
+      "theme": "Motivation Monday",
+      "postType": "inspiration",
+      "idea": "Share digital art with focus on art therapy",
+      "caption": "🎉 FLASH SALE! Get printable coloring pages for 50% off today only!"
+    },
+    "pinterest": {
+      "theme": "Motivation Monday",
+      "postType": "inspiration",
+      "idea": "Behind the scenes of creating wall art",
+      "caption": "Before & After: {transformation} with printable coloring pages"
+    },
+    "blog": "stress relief vs {alternative}: Which is Better for {goal}?",
+    "email": {
+      "subject": "✨ New designs just dropped + exclusive discount",
+      "content": "Behind the scenes content"
+    }
+  },
+  {
+    "date": "2026-02-05",
+    "day": "Thursday",
+    "theme": "Tutorial Tuesday",
+    "instagram": {
+      "theme": "Tutorial Tuesday",
+      "postType": "education",
+      "idea": "Share coloring books with focus on relaxation",
+      "caption": "💭 \"This coloring book changed my life!\" - Thank you @happycustomer! Reviews like this make my day!"
+    },
+    "pinterest": {
+      "theme": "Tutorial Tuesday",
+      "postType": "education",
+      "idea": "Share coloring books with focus on stress relief",
+      "caption": "Before & After: {transformation} with wall art"
+    },
+    "blog": null,
+    "email": null
+  },
+  {
+    "date": "2026-02-06",
+    "day": "Friday",
+    "theme": "Behind-the-Scenes Wednesday",
+    "instagram": {
+      "theme": "Behind-the-Scenes Wednesday",
+      "postType": "transparency",
+      "idea": "Behind the scenes of creating digital art",
+      "caption": "💭 \"This coloring book changed my life!\" - Thank you @happycustomer! Reviews like this make my day!"
+    },
+    "pinterest": {
+      "theme": "Behind-the-Scenes Wednesday",
+      "postType": "transparency",
+      "idea": "Share wall art with focus on stress relief",
+      "caption": "7 Creative coloring books Ideas for Winter"
+    },
+    "blog": null,
+    "email": null
+  },
+  {
+    "date": "2026-02-07",
+    "day": "Saturday",
+    "theme": "Throwback Thursday",
+    "instagram": {
+      "theme": "Throwback Thursday",
+      "postType": "nostalgia",
+      "idea": "Behind the scenes of creating digital art",
+      "caption": "📸 Behind the scenes: Creating digital art. So much love goes into each design!"
+    },
+    "pinterest": {
+      "theme": "Throwback Thursday",
+      "postType": "nostalgia",
+      "idea": "Create design tutorial for adults who color",
+      "caption": "5 Free printable coloring pages Pages to Download Now"
+    },
+    "blog": null,
+    "email": null
+  },
+  {
+    "date": "2026-02-08",
+    "day": "Sunday",
+    "theme": "Feature Friday",
+    "instagram": {
+      "theme": "Feature Friday",
+      "postType": "product",
+      "idea": "Behind the scenes of creating digital art",
+      "caption": "📸 Behind the scenes: Creating printable coloring pages. So much love goes into each design!"
+    },
+    "pinterest": {
+      "theme": "Feature Friday",
+      "postType": "product",
+      "idea": "Share digital art with focus on stress relief",
+      "caption": "Save this! Ultimate Guide to stress relief"
+    },
+    "blog": null,
+    "email": null
+  },
+  {
+    "date": "2026-02-09",
+    "day": "Monday",
+    "theme": "Self-Care Saturday",
+    "instagram": {
+      "theme": "Self-Care Saturday",
+      "postType": "wellness",
+      "idea": "Share digital art with focus on stress relief",
+      "caption": "💭 \"This coloring book changed my life!\" - Thank you @happycustomer! Reviews like this make my day!"
+    },
+    "pinterest": {
+      "theme": "Self-Care Saturday",
+      "postType": "wellness",
+      "idea": "Create design tutorial for parents",
+      "caption": "5 Whimsical digital art Ideas for Winter"
+    },
+    "blog": null,
+    "email": null
+  },
+  {
+    "date": "2026-02-10",
+    "day": "Tuesday",
+    "theme": "Community Sunday",
+    "instagram": {
+      "theme": "Community Sunday",
+      "postType": "engagement",
+      "idea": "Share printable coloring pages with focus on creativity",
+      "caption": "🎉 FLASH SALE! Get printable coloring pages for 50% off today only!"
+    },
+    "pinterest": {
+      "theme": "Community Sunday",
+      "postType": "engagement",
+      "idea": "Behind the scenes of creating wall art",
+      "caption": "20 Creative coloring books Ideas for Winter"
+    },
+    "blog": null,
+    "email": null
+  },
+  {
+    "date": "2026-02-11",
+    "day": "Wednesday",
+    "theme": "Motivation Monday",
+    "instagram": {
+      "theme": "Motivation Monday",
+      "postType": "inspiration",
+      "idea": "Share wall art with focus on relaxation",
+      "caption": "✨ Coloring therapy session with printable coloring pages. Who else finds peace in coloring? 🦋"
+    },
+    "pinterest": {
+      "theme": "Motivation Monday",
+      "postType": "inspiration",
+      "idea": "Create color tutorial for art therapy seekers",
+      "caption": "Before & After: {transformation} with printable coloring pages"
+    },
+    "blog": "How coloring books Changed My {aspect} (And Can Change Yours Too)",
+    "email": null
+  },
+  {
+    "date": "2026-02-12",
+    "day": "Thursday",
+    "theme": "Tutorial Tuesday",
+    "instagram": {
+      "theme": "Tutorial Tuesday",
+      "postType": "education",
+      "idea": "Behind the scenes of creating printable coloring pages",
+      "caption": "📸 Behind the scenes: Creating coloring books. So much love goes into each design!"
+    },
+    "pinterest": {
+      "theme": "Tutorial Tuesday",
+      "postType": "education",
+      "idea": "Create design tutorial for adults who color",
+      "caption": "How to color with printable coloring pages - Step by Step"
+    },
+    "blog": null,
+    "email": null
+  },
+  {
+    "date": "2026-02-13",
+    "day": "Friday",
+    "theme": "Behind-the-Scenes Wednesday",
+    "instagram": {
+      "theme": "Behind-the-Scenes Wednesday",
+      "postType": "transparency",
+      "idea": "Behind the scenes of creating coloring books",
+      "caption": "🎨 Just dropped: digital art! Perfect for art therapy. Link in bio! 💙"
+    },
+    "pinterest": {
+      "theme": "Behind-the-Scenes Wednesday",
+      "postType": "transparency",
+      "idea": "Behind the scenes of creating digital art",
+      "caption": "Before & After: {transformation} with digital art"
+    },
+    "blog": null,
+    "email": null
+  },
+  {
+    "date": "2026-02-14",
+    "day": "Saturday",
+    "theme": "Throwback Thursday",
+    "instagram": {
+      "theme": "Throwback Thursday",
+      "postType": "nostalgia",
+      "idea": "Behind the scenes of creating digital art",
+      "caption": "💭 \"This coloring book changed my life!\" - Thank you @happycustomer! Reviews like this make my day!"
+    },
+    "pinterest": {
+      "theme": "Throwback Thursday",
+      "postType": "nostalgia",
+      "idea": "Behind the scenes of creating printable coloring pages",
+      "caption": "20 Free printable coloring pages Pages to Download Now"
+    },
+    "blog": null,
+    "email": null
+  },
+  {
+    "date": "2026-02-15",
+    "day": "Sunday",
+    "theme": "Feature Friday",
+    "instagram": {
+      "theme": "Feature Friday",
+      "postType": "product",
+      "idea": "Behind the scenes of creating wall art",
+      "caption": "🎉 FLASH SALE! Get wall art for 30% off today only!"
+    },
+    "pinterest": {
+      "theme": "Feature Friday",
+      "postType": "product",
+      "idea": "Share wall art with focus on art therapy",
+      "caption": "7 Free wall art Pages to Download Now"
+    },
+    "blog": null,
+    "email": null
+  },
+  {
+    "date": "2026-02-16",
+    "day": "Monday",
+    "theme": "Self-Care Saturday",
+    "instagram": {
+      "theme": "Self-Care Saturday",
+      "postType": "wellness",
+      "idea": "Share printable coloring pages with focus on relaxation",
+      "caption": "🎨 Just dropped: digital art! Perfect for relaxation. Link in bio! 💙"
+    },
+    "pinterest": {
+      "theme": "Self-Care Saturday",
+      "postType": "wellness",
+      "idea": "Share printable coloring pages with focus on stress relief",
+      "caption": "Save this! Ultimate Guide to stress relief"
+    },
+    "blog": null,
+    "email": null
+  },
+  {
+    "date": "2026-02-17",
+    "day": "Tuesday",
+    "theme": "Community Sunday",
+    "instagram": {
+      "theme": "Community Sunday",
+      "postType": "engagement",
+      "idea": "Share wall art with focus on mindfulness",
+      "caption": "📸 Behind the scenes: Creating coloring books. So much love goes into each design!"
+    },
+    "pinterest": {
+      "theme": "Community Sunday",
+      "postType": "engagement",
+      "idea": "Create relax tutorial for art therapy seekers",
+      "caption": "7 Free wall art Pages to Download Now"
+    },
+    "blog": null,
+    "email": null
+  },
+  {
+    "date": "2026-02-18",
+    "day": "Wednesday",
+    "theme": "Motivation Monday",
+    "instagram": {
+      "theme": "Motivation Monday",
+      "postType": "inspiration",
+      "idea": "Share wall art with focus on relaxation",
+      "caption": "🎨 Just dropped: digital art! Perfect for relaxation. Link in bio! 💙"
+    },
+    "pinterest": {
+      "theme": "Motivation Monday",
+      "postType": "inspiration",
+      "idea": "Behind the scenes of creating printable coloring pages",
+      "caption": "Before & After: {transformation} with wall art"
+    },
+    "blog": "10 Common {problem} Mistakes (And How to Fix Them)",
+    "email": {
+      "subject": "🦋 Behind the scenes: My creative process",
+      "content": "Coloring tips and tutorials"
+    }
+  },
+  {
+    "date": "2026-02-19",
+    "day": "Thursday",
+    "theme": "Tutorial Tuesday",
+    "instagram": {
+      "theme": "Tutorial Tuesday",
+      "postType": "education",
+      "idea": "Share digital art with focus on creativity",
+      "caption": "📸 Behind the scenes: Creating digital art. So much love goes into each design!"
+    },
+    "pinterest": {
+      "theme": "Tutorial Tuesday",
+      "postType": "education",
+      "idea": "Share wall art with focus on mindfulness",
+      "caption": "20 Cute coloring books Ideas for Winter"
+    },
+    "blog": null,
+    "email": null
+  },
+  {
+    "date": "2026-02-20",
+    "day": "Friday",
+    "theme": "Behind-the-Scenes Wednesday",
+    "instagram": {
+      "theme": "Behind-the-Scenes Wednesday",
+      "postType": "transparency",
+      "idea": "Behind the scenes of creating digital art",
+      "caption": "💭 \"This coloring book changed my life!\" - Thank you @happycustomer! Reviews like this make my day!"
+    },
+    "pinterest": {
+      "theme": "Behind-the-Scenes Wednesday",
+      "postType": "transparency",
+      "idea": "Behind the scenes of creating printable coloring pages",
+      "caption": "Before & After: {transformation} with wall art"
+    },
+    "blog": null,
+    "email": null
+  },
+  {
+    "date": "2026-02-21",
+    "day": "Saturday",
+    "theme": "Throwback Thursday",
+    "instagram": {
+      "theme": "Throwback Thursday",
+      "postType": "nostalgia",
+      "idea": "Behind the scenes of creating digital art",
+      "caption": "🎨 Just dropped: digital art! Perfect for mindfulness. Link in bio! 💙"
+    },
+    "pinterest": {
+      "theme": "Throwback Thursday",
+      "postType": "nostalgia",
+      "idea": "Share printable coloring pages with focus on stress relief",
+      "caption": "How to relax with coloring books - Step by Step"
+    },
+    "blog": null,
+    "email": null
+  },
+  {
+    "date": "2026-02-22",
+    "day": "Sunday",
+    "theme": "Feature Friday",
+    "instagram": {
+      "theme": "Feature Friday",
+      "postType": "product",
+      "idea": "Behind the scenes of creating digital art",
+      "caption": "💭 \"This coloring book changed my life!\" - Thank you @happycustomer! Reviews like this make my day!"
+    },
+    "pinterest": {
+      "theme": "Feature Friday",
+      "postType": "product",
+      "idea": "Share printable coloring pages with focus on art therapy",
+      "caption": "Before & After: {transformation} with wall art"
+    },
+    "blog": null,
+    "email": null
+  },
+  {
+    "date": "2026-02-23",
+    "day": "Monday",
+    "theme": "Self-Care Saturday",
+    "instagram": {
+      "theme": "Self-Care Saturday",
+      "postType": "wellness",
+      "idea": "Share printable coloring pages with focus on relaxation",
+      "caption": "🎨 Just dropped: printable coloring pages! Perfect for art therapy. Link in bio! 💙"
+    },
+    "pinterest": {
+      "theme": "Self-Care Saturday",
+      "postType": "wellness",
+      "idea": "Behind the scenes of creating printable coloring pages",
+      "caption": "Before & After: {transformation} with digital art"
+    },
+    "blog": null,
+    "email": null
+  },
+  {
+    "date": "2026-02-24",
+    "day": "Tuesday",
+    "theme": "Community Sunday",
+    "instagram": {
+      "theme": "Community Sunday",
+      "postType": "engagement",
+      "idea": "Create color tutorial for stress relief seekers",
+      "caption": "💭 \"This coloring book changed my life!\" - Thank you @happycustomer! Reviews like this make my day!"
+    },
+    "pinterest": {
+      "theme": "Community Sunday",
+      "postType": "engagement",
+      "idea": "Behind the scenes of creating digital art",
+      "caption": "Save this! Ultimate Guide to digital art"
+    },
+    "blog": null,
+    "email": null
+  },
+  {
+    "date": "2026-02-25",
+    "day": "Wednesday",
+    "theme": "Motivation Monday",
+    "instagram": {
+      "theme": "Motivation Monday",
+      "postType": "inspiration",
+      "idea": "Share wall art with focus on creativity",
+      "caption": "🎉 FLASH SALE! Get coloring books for 50% off today only!"
+    },
+    "pinterest": {
+      "theme": "Motivation Monday",
+      "postType": "inspiration",
+      "idea": "Behind the scenes of creating coloring books",
+      "caption": "Before & After: {transformation} with printable coloring pages"
+    },
+    "blog": "The Science Behind creativity: Why digital art Actually Works",
+    "email": null
+  },
+  {
+    "date": "2026-02-26",
+    "day": "Thursday",
+    "theme": "Tutorial Tuesday",
+    "instagram": {
+      "theme": "Tutorial Tuesday",
+      "postType": "education",
+      "idea": "Behind the scenes of creating coloring books",
+      "caption": "✨ Coloring therapy session with printable coloring pages. Who else finds peace in coloring? 🦋"
+    },
+    "pinterest": {
+      "theme": "Tutorial Tuesday",
+      "postType": "education",
+      "idea": "Behind the scenes of creating digital art",
+      "caption": "How to color with wall art - Step by Step"
+    },
+    "blog": null,
+    "email": null
+  },
+  {
+    "date": "2026-02-27",
+    "day": "Friday",
+    "theme": "Behind-the-Scenes Wednesday",
+    "instagram": {
+      "theme": "Behind-the-Scenes Wednesday",
+      "postType": "transparency",
+      "idea": "Create relax tutorial for art therapy seekers",
+      "caption": "✨ Coloring therapy session with coloring books. Who else finds peace in coloring? 🦋"
+    },
+    "pinterest": {
+      "theme": "Behind-the-Scenes Wednesday",
+      "postType": "transparency",
+      "idea": "Share printable coloring pages with focus on relaxation",
+      "caption": "Before & After: {transformation} with printable coloring pages"
+    },
+    "blog": null,
+    "email": null
+  },
+  {
+    "date": "2026-02-28",
+    "day": "Saturday",
+    "theme": "Throwback Thursday",
+    "instagram": {
+      "theme": "Throwback Thursday",
+      "postType": "nostalgia",
+      "idea": "Create color tutorial for art therapy seekers",
+      "caption": "🎉 FLASH SALE! Get wall art for 30% off today only!"
+    },
+    "pinterest": {
+      "theme": "Throwback Thursday",
+      "postType": "nostalgia",
+      "idea": "Behind the scenes of creating wall art",
+      "caption": "10 Beautiful digital art Ideas for Winter"
+    },
+    "blog": null,
+    "email": null
+  },
+  {
+    "date": "2026-03-01",
+    "day": "Sunday",
+    "theme": "Feature Friday",
+    "instagram": {
+      "theme": "Feature Friday",
+      "postType": "product",
+      "idea": "Behind the scenes of creating digital art",
+      "caption": "💭 \"This coloring book changed my life!\" - Thank you @happycustomer! Reviews like this make my day!"
+    },
+    "pinterest": {
+      "theme": "Feature Friday",
+      "postType": "product",
+      "idea": "Behind the scenes of creating coloring books",
+      "caption": "Before & After: {transformation} with coloring books"
+    },
+    "blog": null,
+    "email": null
+  },
+  {
+    "date": "2026-03-02",
+    "day": "Monday",
+    "theme": "Self-Care Saturday",
+    "instagram": {
+      "theme": "Self-Care Saturday",
+      "postType": "wellness",
+      "idea": "Behind the scenes of creating digital art",
+      "caption": "💭 \"This coloring book changed my life!\" - Thank you @happycustomer! Reviews like this make my day!"
+    },
+    "pinterest": {
+      "theme": "Self-Care Saturday",
+      "postType": "wellness",
+      "idea": "Create create tutorial for parents",
+      "caption": "Before & After: {transformation} with printable coloring pages"
+    },
+    "blog": null,
+    "email": null
+  },
+  {
+    "date": "2026-03-03",
+    "day": "Tuesday",
+    "theme": "Community Sunday",
+    "instagram": {
+      "theme": "Community Sunday",
+      "postType": "engagement",
+      "idea": "Behind the scenes of creating printable coloring pages",
+      "caption": "🎉 FLASH SALE! Get digital art for 20% off today only!"
+    },
+    "pinterest": {
+      "theme": "Community Sunday",
+      "postType": "engagement",
+      "idea": "Create create tutorial for art therapy seekers",
+      "caption": "Before & After: {transformation} with digital art"
+    },
+    "blog": null,
+    "email": null
+  },
+  {
+    "date": "2026-03-04",
+    "day": "Wednesday",
+    "theme": "Motivation Monday",
+    "instagram": {
+      "theme": "Motivation Monday",
+      "postType": "inspiration",
+      "idea": "Create create tutorial for art therapy seekers",
+      "caption": "🎨 Just dropped: digital art! Perfect for mindfulness. Link in bio! 💙"
+    },
+    "pinterest": {
+      "theme": "Motivation Monday",
+      "postType": "inspiration",
+      "idea": "Share coloring books with focus on art therapy",
+      "caption": "15 Free wall art Pages to Download Now"
+    },
+    "blog": "How digital art Changed My {aspect} (And Can Change Yours Too)",
+    "email": {
+      "subject": "💡 5 tips for better coloring",
+      "content": "New release announcements"
+    }
+  },
+  {
+    "date": "2026-03-05",
+    "day": "Thursday",
+    "theme": "Tutorial Tuesday",
+    "instagram": {
+      "theme": "Tutorial Tuesday",
+      "postType": "education",
+      "idea": "Behind the scenes of creating coloring books",
+      "caption": "🎉 FLASH SALE! Get digital art for 30% off today only!"
+    },
+    "pinterest": {
+      "theme": "Tutorial Tuesday",
+      "postType": "education",
+      "idea": "Behind the scenes of creating coloring books",
+      "caption": "15 Free printable coloring pages Pages to Download Now"
+    },
+    "blog": null,
+    "email": null
+  }
+]
